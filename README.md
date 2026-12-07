@@ -117,7 +117,7 @@ Vite writes the production bundle to `dist/`. `vercel.json` rewrites requests to
 5. Redeploy after setting or changing environment variables.
 6. Configure Flask CORS to permit the deployed Vercel origin.
 
-Live demo URL: **not deployed yet**.
+Live demo URL: https://tomato-disease-detection-ten.vercel.app
 
 ## Known limitations
 
